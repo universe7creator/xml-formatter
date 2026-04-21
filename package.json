@@ -1,0 +1,14 @@
+{
+  "name": "xml-formatter",
+  "version": "1.0.0",
+  "description": "Format, validate, and beautify XML with syntax highlighting and error detection",
+  "main": "api/process.js",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "vercel-build": "echo 'Build complete'"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
